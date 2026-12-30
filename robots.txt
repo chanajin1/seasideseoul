@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chanajin1.github.io/seasideseoul/sitemap.xml
