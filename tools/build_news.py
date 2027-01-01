@@ -2,7 +2,7 @@
 import json,os,re,shutil,glob,html,sys
 B='https://chanajin1.github.io/seasideseoul/'
 KK='https://open.kakao.com/o/s2FvSD7h'
-PLACE='https://map.naver.com/p/search/%EC%94%A8%EC%82%AC%EC%9D%B4%EB%93%9C%EC%84%9C%EC%9A%B8'
+PLACE='https://map.naver.com/p/entry/place/2027747456'
 PER=20
 BAN=['발렛','무제한','미안해','케이터링으로','최고의','특별한 순간','소중한 추억','잊지 못할','선사','따로 안 구하','아이폰 스냅','제휴','—','·','100%','보장']
 def prices():
